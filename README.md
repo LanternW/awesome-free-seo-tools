@@ -53,6 +53,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Rich Results Test](https://search.google.com/test/rich-results): Google's test for whether a page's structured data is eligible for rich results.
 - [Schema Markup Validator](https://validator.schema.org/): validates any schema.org markup (JSON-LD, Microdata, RDFa), not only the types Google uses.
 - [Schema Markup Generator](https://seopeck.com/tool/schema-markup-generator) **(SEOpeck)**: builds JSON-LD for FAQ, Article, Organization, LocalBusiness and BreadcrumbList from a form.
+- [Event Schema Generator](https://digitalscholar.in/event-schema-generator/): builds Event JSON-LD from a form with the event's name, dates, venue and tickets, with no account needed.
 
 ## Crawling, robots.txt and AI crawlers
 
