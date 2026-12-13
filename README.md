@@ -120,6 +120,7 @@ The first two tools every site should set up. They show how search engines see y
 ## Analytics
 
 - [Google Analytics](https://analytics.google.com/): traffic, sources and engagement.
+- [Vaneform](https://vaneform.com/): check monthly visit estimates and traffic sources from Similarweb. Daily limit for new lookups: 3 as a guest or 10 with a free account.
 
 ## Learning resources
 
