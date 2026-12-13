@@ -72,6 +72,7 @@ The first two tools every site should set up. They show how search engines see y
 - [HTTP Status Code Checker](https://seopeck.com/tool/http-status-code-checker) **(SEOpeck)**: shows the status code a URL returns.
 - [HTTP Headers Parser](https://seopeck.com/tool/http-headers-parser) **(SEOpeck)**: shows every response header, including caching and security headers.
 - [.htaccess Redirect Generator](https://seopeck.com/tool/htaccess-generator) **(SEOpeck)**: writes Apache redirect rules.
+- [Redirect Desk](https://kit.chcbz.net/redirect-desk/check.html): checks a Shopify redirect CSV for loops, extra hops and conflicting targets before import, without uploading the file.
 - [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status): the reference for what each code means.
 
 ## Speed and Core Web Vitals
