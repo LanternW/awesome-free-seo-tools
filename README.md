@@ -6,6 +6,8 @@ A curated list of **free** SEO and webmaster tools: things you can use without p
 
 > **Disclosure:** this list is maintained by [Nadeem Akram](https://seopeck.com/page/about-us), who also builds [SEOpeck](https://seopeck.com). SEOpeck tools are marked **(SEOpeck)** so you can tell them apart. Suggestions for other free tools are welcome; see [Contributing](#contributing).
 
+⭐ **Find this list useful?** [Star the repo](https://github.com/Nadeem035/awesome-free-seo-tools) so you can find it again and other people can discover it.
+
 ## Contents
 
 - [Search engine consoles](#search-engine-consoles)
