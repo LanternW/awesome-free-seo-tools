@@ -64,6 +64,8 @@ The first two tools every site should set up. They show how search engines see y
 - [AI Crawler Checker](https://seopeck.com/tool/ai-crawler-checker) **(SEOpeck)**: reads a site's robots.txt and shows which AI crawlers (GPTBot, ClaudeBot, Google-Extended, PerplexityBot and more) are allowed or blocked.
 - [ai-crawlers-robots-txt](https://github.com/Nadeem035/ai-crawlers-robots-txt): a maintained list of AI crawler user agents with ready-to-use robots.txt templates (same maintainer).
 - [Robots.txt Generator](https://seopeck.com/tool/robotstxt-generator) **(SEOpeck)**: builds a robots.txt with per-crawler rules, crawl delay and a sitemap line.
+- [Robots.txt Tester](https://seopeck.com/tool/robots-txt-tester) **(SEOpeck)**: tests whether robots.txt allows or blocks a URL for Googlebot, Bingbot, GPTBot or any other crawler, and shows which rule decides.
+- [Qilivo Robots.txt Tester](https://qilivo.com/en/web-seo/robots/): tests a URL and crawler name against robots.txt rules you paste in, so you can check a draft before publishing it.
 - [llms.txt Checker](https://seopeck.com/tool/llms-txt-checker) **(SEOpeck)**: checks whether a site has an llms.txt file and whether it follows the format.
 - [llmstxt.org](https://llmstxt.org/): the proposal that defines the llms.txt format.
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com/): generates an XML sitemap for small sites (free up to 500 pages).
