@@ -44,6 +44,7 @@ The first two tools every site should set up. They show how search engines see y
 - [Wappalyzer](https://www.wappalyzer.com/apps/): browser extension that shows the CMS, frameworks and other technologies a site uses (the extension is free).
 - [CMS Detector](https://seopeck.com/tool/cms-detector) **(SEOpeck)**: shows which CMS, ecommerce platform, framework and analytics a website is built with, without installing anything.
 - [Sitewalk for ChatGPT](https://sitewalkseo.com/): technical SEO audit of a site from inside ChatGPT, with problems ranked by what to fix first (5 free audits a month, sign in with an email code).
+- [SEOskop meta tag checker](https://seoskop.ru/proverka-metategov/): inspects page titles, meta descriptions, headings and canonical/robots declarations (Russian interface, rate-limited free checks).
 
 ## Titles, descriptions and social previews
 
