@@ -142,6 +142,7 @@ Know a genuinely free SEO tool that belongs here? Open a pull request or an issu
 2. One line per tool: link, then what it does, in plain words. No marketing language.
 3. Put it in the section that matches the job it does.
 4. Paid-only tools, link-selling services and "instant backlinks" products are not accepted.
+5. Standalone tools only. AI skills, prompts and prompt packs are not accepted.
 
 ## License
 
