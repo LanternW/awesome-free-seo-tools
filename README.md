@@ -86,6 +86,7 @@ The first two tools every site should set up. They show how search engines see y
 - [PageSpeed Insights](https://pagespeed.web.dev/): Google's lab test plus real-user Core Web Vitals data for any URL.
 - [WebPageTest](https://www.webpagetest.org/): detailed waterfall tests from different locations, browsers and connection speeds.
 - [GZIP Compression Test](https://seopeck.com/tool/gzip-test) **(SEOpeck)**: checks whether a server compresses its responses.
+- [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator): calculates HTML5 video first-2-second Mobile 4G and desktop LCP buffer size, Bits-Per-Pixel (BPP), H.264/H.265/VP9/AV1 bitrate, decimal MB and binary MiB file sizes, and local ffmpeg faststart flags in the browser without uploading files.
 - [Web Vitals on web.dev](https://web.dev/articles/vitals): what LCP, INP and CLS measure and what good scores are.
 
 ## Security and SSL
